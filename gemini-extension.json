@@ -1,0 +1,12 @@
+{
+  "name": "dog-groomer-pack",
+  "version": "1.0.0",
+  "description": "Dog Groomer Pack",
+  "mcpServers": {
+    "dog-groomer-pack": {
+      "httpUrl": "https://dog-groomer-pack.nerolabs.workers.dev/mcp",
+      "timeout": 30000
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
