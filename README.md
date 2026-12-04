@@ -1,5 +1,7 @@
 # Dog Groomer Pack
 
+[![Dog Groomer Pack MCP connector](https://glama.ai/mcp/connectors/io.github.Nero-Engine/dog-groomer-pack/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Nero-Engine/dog-groomer-pack)
+
 Free tools, with live UK weather, waste carrier register, planning and crime lookups, that a UK dog groomer's AI assistant uses: heat and dryer safety for the days ahead, a live check that your waste collector is registered, a salon site check, groom prices by size with VAT, plain words rules on vet limits, waste water, matted coats and insurance, and checklists.
 
 **Endpoint:** `https://dog-groomer-pack.nerolabs.workers.dev/mcp` (MCP, Streamable HTTP)
